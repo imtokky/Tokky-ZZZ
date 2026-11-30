@@ -49,6 +49,9 @@ join my discord server: https://discord.gg/7c38bMcMK5
 ## Misc
 - FPS Unlock
 - Skin Unlock
+- Instant Daily
+- Unlock All Agents
+- Wallpaper Unlock
 
 ## Settings
 - Config
