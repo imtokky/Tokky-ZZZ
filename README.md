@@ -52,6 +52,7 @@ join my discord server: https://discord.gg/7c38bMcMK5
 - Instant Daily
 - Unlock All Agents
 - Wallpaper Unlock
+- Menu Decor Unlock
 
 ## Settings
 - Config
