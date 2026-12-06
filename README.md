@@ -14,6 +14,7 @@ join my discord server: https://discord.gg/7c38bMcMK5
 - Signature W-Engine
 - Infinite SP
 - Max Skill Level
+- Perfect Drive Discs
 
 ## Combat
 - Multi Hit
@@ -47,6 +48,10 @@ join my discord server: https://discord.gg/7c38bMcMK5
   - ESP
   - Auto Collect
   - - Without Open
+  - - Collect Wishlist items
+  - - Item Filter
+- Auto Quest
+- Quest TP
 
 ## Misc
 - FPS Unlock
@@ -55,6 +60,8 @@ join my discord server: https://discord.gg/7c38bMcMK5
 - Unlock All Agents
 - Wallpaper Unlock
 - Menu Decor Unlock
+- Title / Badge Unlock
+- Namecard Unlock
 
 ## Settings
 - Config
